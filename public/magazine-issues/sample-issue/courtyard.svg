@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" role="img">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="750" fill="#e9dcc7" />
+
+  <g fill="#d6c5aa">
+    <rect x="60" y="50" width="880" height="130" />
+    <rect x="60" y="570" width="880" height="130" />
+    <rect x="60" y="180" width="120" height="390" />
+    <rect x="820" y="180" width="120" height="390" />
+  </g>
+
+  <g stroke="#c1ae92" stroke-width="2" opacity="0.7">
+    <path d="M125 50 V180 M190 50 V180 M255 50 V180 M320 50 V180 M385 50 V180 M450 50 V180 M515 50 V180 M580 50 V180 M645 50 V180 M710 50 V180 M775 50 V180 M840 50 V180" />
+    <path d="M60 115 H180 M820 115 H940" />
+    <path d="M125 180 V570 M60 245 H180 M60 310 H180 M60 375 H180 M60 440 H180 M60 505 H180" />
+    <path d="M875 180 V570 M820 245 H940 M820 310 H940 M820 375 H940 M820 440 H940 M820 505 H940" />
+    <path d="M125 570 V700 M190 570 V700 M255 570 V700 M320 570 V700 M385 570 V700 M450 570 V700 M515 570 V700 M580 570 V700 M645 570 V700 M710 570 V700 M775 570 V700 M840 570 V700" />
+    <path d="M60 635 H940" />
+  </g>
+
+  <rect x="180" y="180" width="640" height="390" fill="#e6d8c2" stroke="#b9a68a" stroke-width="3" />
+
+  <path d="M180 180 H520 L400 570 H180 Z" fill="#f8eeda" opacity="0.45" />
+
+  <g>
+    <rect x="240" y="290" width="250" height="180" fill="#7e9187" stroke="#5d6f66" stroke-width="6" />
+    <g stroke="#a9bbb0" stroke-width="3" opacity="0.8">
+      <path d="M265 335 H330" />
+      <path d="M300 375 H400" />
+      <path d="M265 415 H345" />
+    </g>
+  </g>
+
+  <ellipse cx="620" cy="395" rx="135" ry="85" fill="#cfbfa6" opacity="0.7" />
+
+  <g>
+    <circle cx="670" cy="335" r="105" fill="#5c6a52" />
+    <circle cx="612" cy="388" r="68" fill="#4b5843" />
+    <circle cx="728" cy="392" r="52" fill="#6b7b5f" />
+    <circle cx="670" cy="335" r="9" fill="#3b4433" />
+  </g>
+
+  <rect x="180" y="510" width="640" height="18" fill="#d9c9b0" />
+
+  <g fill="#c3b096">
+    <rect x="250" y="540" width="38" height="38" />
+    <rect x="308" y="540" width="38" height="38" />
+    <rect x="366" y="540" width="38" height="38" />
+  </g>
+  <g fill="#5f6d54">
+    <circle cx="269" cy="559" r="12" />
+    <circle cx="327" cy="559" r="12" />
+    <circle cx="385" cy="559" r="12" />
+  </g>
+
+  <rect width="1000" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode: overlay" />
+</svg>
