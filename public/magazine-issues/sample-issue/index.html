@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>نشریه‌ی نمونه — شماره‌ی ۰۱</title>
+    <title>نشریه‌ی فناوری نو — شماره ۱۸</title>
     <meta
       name="description"
-      content="شماره‌ی آزمایشی نشریه‌ی نمونه: سه مقاله‌ی کوتاه درباره‌ی نور، حیاط و سفر. این صفحه فقط برای بررسی قالب نشریه است."
+      content="شماره‌ی آزمایشی نشریه‌ی فناوری نو، نشریه‌ی علمی و فرهنگی دانشکده‌ی مهندسی کامپیوتر: سه مقاله‌ی کوتاه درباره‌ی هوش مصنوعی، فرهنگ فناوری و معماری نرم‌افزار."
     />
-    <meta name="theme-color" content="#17130f" />
+    <meta name="theme-color" content="#4a2f78" />
     <link rel="stylesheet" href="magazine.css" />
   </head>
   <body>
@@ -21,245 +21,263 @@
       </p>
     </div>
 
+    <header class="page-head">
+      <div class="page-head__inner">
+        <h1>نشریه‌ی فناوری نو</h1>
+        <p class="page-head__eyebrow">نشریه‌ی علمی و فرهنگی دانشکده‌ی مهندسی کامپیوتر</p>
+      </div>
+    </header>
+
     <main>
-      <article class="issue">
-        <!-- ================= Cover ================= -->
-        <section class="cover" id="top" aria-labelledby="issue-title">
-          <div class="cover__art" aria-hidden="true">
-            <img src="cover.svg" alt="" width="1200" height="1500" />
+      <!-- ================= Hero ================= -->
+      <section class="hero" aria-labelledby="hero-title">
+        <aside class="cover-card" aria-label="جلد شماره ۱۸">
+          <p class="cover-card__kicker">نشریه‌ی علمی و فرهنگی دانشکده‌ی مهندسی کامپیوتر</p>
+          <p class="cover-card__title">فناوری نو</p>
+          <p class="cover-card__tag">آینده‌ای که امروز می‌سازیم</p>
+          <div class="cover-card__figure">
+            <img
+              src="cover-tech.svg"
+              alt="لپ‌تاپی با صفحه‌ی روشن و خطوط کد"
+              width="900"
+              height="675"
+            />
           </div>
+          <p class="cover-card__issue">شماره ۱۸ · آذر ۱۴۰۵</p>
+        </aside>
 
-          <header class="cover__top">
-            <p class="cover__brand">
-              <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
-                <path d="M4 29V15a12 12 0 0 1 24 0v14" fill="none" stroke="currentColor" stroke-width="1.7" />
-                <path d="M11 29V17a5 5 0 0 1 10 0v12" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55" />
-              </svg>
-              فصل‌نامه‌ی معماری و زندگی
-            </p>
-            <p class="cover__issue">شماره‌ی ۰۱ · پاییز ۱۴۰۵</p>
-          </header>
+        <div class="hero__text">
+          <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>فناوری</p>
+          <h2 id="hero-title">آینده‌ای که امروز می‌سازیم</h2>
+          <p class="hero__meta">
+            <span>انجمن علمی کامپیوتر</span>
+            <span aria-hidden="true">·</span>
+            <span>شماره ۱۸</span>
+            <span aria-hidden="true">·</span>
+            <span>آذر ۱۴۰۵</span>
+          </p>
+          <p class="hero__body">
+            نشریه‌ی فناوری نو فضایی برای طرح پرسش‌های تازه و بازتاب اندیشه‌های دانشجویان است. در این شماره، همراه
+            یادداشت‌ها، پژوهش‌ها و گفت‌وگوهایی می‌شویم که فناوری را از زاویه‌ای انسانی می‌نگرند.
+          </p>
+          <button class="btn" type="button" data-print>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+              <path d="M14 3v5h5" />
+            </svg>
+            دریافت نسخه‌ی PDF (نمایشی)
+          </button>
+        </div>
+      </section>
 
-          <div class="cover__title">
-            <p class="cover__overline">پرونده‌ی این شماره</p>
-            <h1 id="issue-title">نشریه‌ی <span class="cover__accent">نمونه</span></h1>
-            <p class="cover__dek">پرونده‌ای درباره‌ی نور، سکوت و خانه‌هایی که آرام می‌مانند.</p>
-          </div>
+      <!-- ================= Contents ================= -->
+      <section class="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">در این شماره می‌خوانید</h2>
+        <ol class="contents__list">
+          <li class="contents__item">
+            <a href="#article-1">
+              <span class="contents__name">هوش مصنوعی؛ هم‌مسیر اندیشه یا جایگزین آن؟</span>
+              <span class="contents__page">
+                ۰۴
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 5l-7 7 7 7" />
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li class="contents__item">
+            <a href="#article-2">
+              <span class="contents__name">از خط فرمان تا زندگی روزمره</span>
+              <span class="contents__page">
+                ۱۲
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 5l-7 7 7 7" />
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li class="contents__item">
+            <a href="#article-3">
+              <span class="contents__name">معماری نرم‌افزار؛ ایده‌هایی که می‌توان ساخت</span>
+              <span class="contents__page">
+                ۲۰
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 5l-7 7 7 7" />
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li class="contents__item">
+            <a href="#about">
+              <span class="contents__name">آشنایی با انجمن منتشرکننده</span>
+              <span class="contents__page">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 5l-7 7 7 7" />
+                </svg>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
 
-          <div class="cover__bottom">
-            <ul class="cover__lines">
-              <li class="cover__line">
-                <strong>معماری سکوت</strong>
-                <span>چطور یک دیوار ساده، فضای یک خانه را عوض می‌کند.</span>
-              </li>
-              <li class="cover__line">
-                <strong>راهنمای نور طبیعی</strong>
-                <span>سه تصمیم کوچک برای خانه‌های کوچک.</span>
-              </li>
-              <li class="cover__line">
-                <strong>گفت‌وگو با یک باغبان شهری</strong>
-                <span>درباره‌ی گیاهانی که در بالکن دوام می‌آورند.</span>
-              </li>
-            </ul>
+      <!-- ================= Articles ================= -->
+      <section class="features" id="articles" aria-label="مقاله‌های این شماره">
+        <div class="features__inner">
+          <article class="feature" id="article-1">
+            <header class="feature__head">
+              <p class="feature__kicker">
+                <span class="feature__cat">هوش مصنوعی</span>
+                <span class="feature__page">صفحه‌ی ۰۴</span>
+              </p>
+              <h2>هوش مصنوعی؛ هم‌مسیر اندیشه یا جایگزین آن؟</h2>
+              <p class="feature__lede">
+                وقتی ماشین‌ها می‌نویسند و ترجمه می‌کنند، پرسش دیگر «چه می‌تواند بکند؟» نیست؛ «چه چیزی را نباید به آن
+                سپرد؟» است.
+              </p>
+            </header>
 
-            <div class="cover__meta">
-              <span class="barcode" aria-hidden="true"></span>
-              <span>۴۵٬۰۰۰ تومان</span>
+            <figure class="feature__figure">
+              <img
+                src="ai-network.svg"
+                alt="نمودار انتزاعی از گره‌ها و اتصال‌های یک شبکه‌ی عصبی"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <figcaption>هر گره یک تصمیم؛ هر خط یک احتمال.</figcaption>
+            </figure>
+
+            <div class="feature__body">
+              <p>
+                در سال‌های اخیر، مدل‌های زبانی از آزمایشگاه بیرون آمده‌اند و به ابزار روزمره‌ی دانشجویان تبدیل شده‌اند.
+                این همراهی تازه هم فرصت است و هم مسئولیت: فرصتِ صرفه‌جویی در کارهای تکراری، و مسئولیتِ فهمیدن آنچه به
+                ماشین سپرده می‌شود.
+              </p>
+
+              <blockquote class="pullquote">
+                <p>ابزار خوب جای فکر کردن را نمی‌گیرد؛ فقط وقت بیشتری برای فکر کردن می‌گذارد.</p>
+              </blockquote>
+
+              <p>
+                در این شماره سه تجربه‌ی کوتاه از کلاس‌های کامپیوتر را مرور می‌کنیم: جایی که هوش مصنوعی به نوشتن کد کمک
+                کرد، جایی که اشتباه کرد، و جایی که کسی تصمیم گرفت از آن استفاده نکند.
+              </p>
+
+              <p class="feature__byline">تحریریه‌ی نمونه · تصویر: تصویرسازی نمونه</p>
             </div>
-          </div>
-        </section>
+          </article>
 
-        <!-- ================= Contents ================= -->
-        <section class="toc" aria-labelledby="toc-title">
-          <div class="toc__inner">
-            <div class="toc__head">
-              <h2 id="toc-title">فهرست</h2>
-              <span>سه مقاله · شماره‌ی ۰۱</span>
+          <article class="feature feature--flip" id="article-2">
+            <header class="feature__head">
+              <p class="feature__kicker">
+                <span class="feature__cat">فرهنگ فناوری</span>
+                <span class="feature__page">صفحه‌ی ۱۲</span>
+              </p>
+              <h2>از خط فرمان تا زندگی روزمره</h2>
+              <p class="feature__lede">
+                برای بیشتر آدم‌ها نرم‌افزار چیزی است که روی صفحه اتفاق می‌افتد؛ برای ما، خط فرمان خانه‌ی اول است.
+              </p>
+            </header>
+
+            <figure class="feature__figure">
+              <img
+                src="terminal.svg"
+                alt="پنجره‌ی ترمینال تیره با خطوط کد و مکان‌نمای روشن"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <figcaption>خط فرمان؛ جایی که همه‌چیز شروع می‌شود.</figcaption>
+            </figure>
+
+            <div class="feature__body">
+              <p>
+                هر کسی که یک بار دستورها را در ترمینال نوشته باشد می‌داند که خط فرمان فقط ابزار نیست؛ نوعی زبان است.
+                زبانِ کوتاه و دقیقِ کسانی که می‌خواهند بدانند پشت صفحه چه می‌گذرد.
+              </p>
+              <p>
+                در این یادداشت از عادت‌های کوچکی می‌گوییم که کار روزمره‌ی یک دانشجوی کامپیوتر را ساده‌تر می‌کند.
+              </p>
+
+              <h3 class="checklist__title">سه عادت کوچک</h3>
+              <ul class="checklist">
+                <li>یک اسکریپت کوتاه برای پشتیبان‌گیری روزانه.</li>
+                <li>نام‌های کوتاه و یکدست برای پوشه‌ها.</li>
+                <li>خواندن پیام خطا، از پایین به بالا.</li>
+              </ul>
+
+              <p class="feature__byline">تحریریه‌ی نمونه · تصویر: تصویرسازی نمونه</p>
             </div>
+          </article>
 
-            <ol class="toc__list">
-              <li class="toc__item">
-                <a href="#article-1">
-                  <span class="toc__num">۰۴</span>
-                  <span class="toc__title">نور، سکوت، و شکل زندگی</span>
-                  <span class="toc__leader" aria-hidden="true"></span>
-                  <span class="toc__cat">معماری</span>
-                </a>
-              </li>
-              <li class="toc__item">
-                <a href="#article-2">
-                  <span class="toc__num">۱۲</span>
-                  <span class="toc__title">خانه‌هایی که نفس می‌کشند</span>
-                  <span class="toc__leader" aria-hidden="true"></span>
-                  <span class="toc__cat">طراحی داخلی</span>
-                </a>
-              </li>
-              <li class="toc__item">
-                <a href="#article-3">
-                  <span class="toc__num">۲۰</span>
-                  <span class="toc__title">چهل روز در حاشیه‌ی شهر</span>
-                  <span class="toc__leader" aria-hidden="true"></span>
-                  <span class="toc__cat">سفر</span>
-                </a>
-              </li>
-            </ol>
-          </div>
-        </section>
+          <article class="feature" id="article-3">
+            <header class="feature__head">
+              <p class="feature__kicker">
+                <span class="feature__cat">مهندسی نرم‌افزار</span>
+                <span class="feature__page">صفحه‌ی ۲۰</span>
+              </p>
+              <h2>معماری نرم‌افزار؛ ایده‌هایی که می‌توان ساخت</h2>
+              <p class="feature__lede">
+                معماری خوب پیش از آنکه در نمودارها دیده شود، در تصمیم‌های کوچک روزمره پیدا می‌شود.
+              </p>
+            </header>
 
-        <!-- ================= Articles ================= -->
-        <section class="features" id="articles" aria-label="مقاله‌های این شماره">
-          <div class="features__inner">
-            <article class="feature" id="article-1">
-              <header class="feature__head">
-                <p class="feature__kicker">
-                  <span class="feature__cat">معماری</span>
-                  <span class="feature__page">صفحه‌ی ۰۴</span>
-                </p>
-                <h2>نور، سکوت، و شکل زندگی</h2>
-                <p class="feature__lede">
-                  در خانه‌هایی که پنجره‌شان با دقت انتخاب شده، صبح دیرتر شروع می‌شود و شب آرام‌تر تمام می‌شود.
-                </p>
-              </header>
+            <figure class="feature__figure">
+              <img
+                src="layers.svg"
+                alt="سه لایه‌ی مستطیلی روی هم با نقطه‌هایی به نشانه‌ی ماژول‌ها"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <figcaption>لایه‌ها؛ هر ماژول یک مسئولیت.</figcaption>
+            </figure>
 
-              <figure class="feature__figure">
-                <img
-                  src="light-study.svg"
-                  alt="اتاقی روشن با نور صبح روی دیوار و یک گلدان در سایه"
-                  width="1000"
-                  height="750"
-                  loading="lazy"
-                />
-                <figcaption>اتاقی رو به شرق؛ نور صبح روی دیوار گچی.</figcaption>
-              </figure>
+            <div class="feature__body">
+              <p>
+                نرم‌افزاری که امروز می‌نویسیم، فردا باید توسط کسی دیگر خوانده شود؛ شاید خودمان در ترم بعد، شاید همکلاسی
+                تازه. معماری، هنرِ نوشتن برای آن خواننده‌ی ناشناس است.
+              </p>
+              <p>
+                سه ایده‌ی ساده در پروژه‌های دانشجویی جواب می‌دهند: هر ماژول یک مسئولیت، نام‌هایی که خودشان توضیح
+                می‌دهند، و تست‌هایی که پیش از زیبایی، درست بودن را ثابت می‌کنند.
+              </p>
 
-              <div class="feature__body">
-                <p>
-                  خانه از جایی شروع می‌شود که نور تصمیم می‌گیرد کجا بایستد. در بسیاری از خانه‌های امروزی، پنجره فقط
-                  راهی برای عبور هواست؛ اما در خانه‌هایی که با دقت طراحی شده‌اند، پنجره یک ابزار است: صبح را نرم‌تر
-                  می‌کند، بعدازظهر را کوتاه‌تر می‌کند و شب را به اتاق‌ها برمی‌گرداند.
-                </p>
+              <p class="feature__byline">تحریریه‌ی نمونه · تصویر: تصویرسازی نمونه</p>
+            </div>
+          </article>
+        </div>
+      </section>
 
-                <blockquote class="pullquote">
-                  <p>سکوت متریالی است که نمی‌شود خرید؛ فقط می‌شود برایش جا باز کرد.</p>
-                </blockquote>
-
-                <p>
-                  در این شماره به سه تصمیم کوچک پرداخته‌ایم که بدون تغییر نقشه، حال یک اتاق را عوض می‌کنند: جای
-                  پنجره، ضخامت دیوار، و رنگی که روی آن نشسته است.
-                </p>
-                <p>
-                  هیچ‌کدام از این‌ها متریال گران‌قیمت نمی‌خواهند. فقط کمی صبر، و نگاهی که نور را جدی بگیرد.
-                </p>
-
-                <p class="feature__byline">تحریریه‌ی نمونه · تصویر: تصویرسازی نمونه</p>
-              </div>
-            </article>
-
-            <article class="feature feature--flip" id="article-2">
-              <header class="feature__head">
-                <p class="feature__kicker">
-                  <span class="feature__cat">طراحی داخلی</span>
-                  <span class="feature__page">صفحه‌ی ۱۲</span>
-                </p>
-                <h2>خانه‌هایی که نفس می‌کشند</h2>
-                <p class="feature__lede">
-                  یک حیاط کوچک می‌تواند بزرگ‌ترین اتاق یک خانه باشد؛ اتاقی بدون سقف و بدون دیوار.
-                </p>
-              </header>
-
-              <figure class="feature__figure">
-                <img
-                  src="courtyard.svg"
-                  alt="نمای از بالا از یک حیاط مرکزی با حوض آب و یک درخت"
-                  width="1000"
-                  height="750"
-                  loading="lazy"
-                />
-                <figcaption>حیاط مرکزی؛ آب، سایه و یک درخت.</figcaption>
-              </figure>
-
-              <div class="feature__body">
-                <p>
-                  حیاط، قدیمی‌ترین راه‌حل اقلیمی ماست: یک فضای خالی در میانه‌ی خانه که هوا را خنک می‌کند، نور را به
-                  اتاق‌های داخلی می‌رساند و به ساکنانش اجازه می‌دهد بدون بیرون رفتن، بیرون باشند.
-                </p>
-                <p>
-                  در خانه‌های کوچک امروز، همین ایده در ابعاد یک بالکن یا یک نورگیر تکرار می‌شود. گیاه، آب و یک سطح
-                  سایه‌دار کافی است تا اتاق نشیمن نفس بکشد.
-                </p>
-
-                <h3 class="checklist__title">سه تصمیم کوچک</h3>
-                <ul class="checklist">
-                  <li>یک گیاه بلند در گوشه‌ای که سایه بیندازد.</li>
-                  <li>یک سطح مرطوب، سنگ یا آب، در مسیر باد.</li>
-                  <li>یک صندلی که فقط برای نشستن و نگاه کردن باشد.</li>
-                </ul>
-
-                <p class="feature__byline">تحریریه‌ی نمونه · تصویر: تصویرسازی نمونه</p>
-              </div>
-            </article>
-
-            <article class="feature" id="article-3">
-              <header class="feature__head">
-                <p class="feature__kicker">
-                  <span class="feature__cat">سفر</span>
-                  <span class="feature__page">صفحه‌ی ۲۰</span>
-                </p>
-                <h2>چهل روز در حاشیه‌ی شهر</h2>
-                <p class="feature__lede">
-                  یادداشت‌هایی از خانه‌ای با دیوارهای ضخیم و پنجره‌های کوچک، جایی که زمان کندتر می‌گذرد.
-                </p>
-              </header>
-
-              <figure class="feature__figure">
-                <img
-                  src="coast-arch.svg"
-                  alt="نمای یک قوس رو به دریا با یک صندلی تنها در نور"
-                  width="1000"
-                  height="750"
-                  loading="lazy"
-                />
-                <figcaption>قوسی رو به دریا؛ جایی که دیوار به افق می‌رسد.</figcaption>
-              </figure>
-
-              <div class="feature__body">
-                <p>
-                  چهل روز در حاشیه‌ی شهر زندگی کردیم؛ در خانه‌ای که دیوارهایش ضخیم بود و پنجره‌هایش کوچک. صبح‌ها با
-                  صدای پرنده‌ها بیدار می‌شدیم و شب‌ها زودتر از همیشه می‌خوابیدیم.
-                </p>
-                <p>
-                  آنچه در این سفر یاد گرفتیم ساده بود: راحتی بیشتر از آنکه به اندازه بستگی داشته باشد، به نسبت بستگی
-                  دارد؛ نسبت پنجره به دیوار، سایه به آفتاب، و سکوت به صدا.
-                </p>
-                <p>
-                  این یادداشت‌ها قرار نیست راهنما باشند؛ فقط چند مشاهده‌ی پراکنده‌اند از جایی که زمان کندتر می‌گذرد.
-                </p>
-
-                <p class="feature__byline">تحریریه‌ی نمونه · تصویر: تصویرسازی نمونه</p>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- ================= Closing ================= -->
-        <section class="closing">
-          <div class="closing__inner">
-            <h2>پایان شماره‌ی نمونه</h2>
-            <p>
-              این شماره فقط برای آزمودن قالب نشریه ساخته شده است. متن‌ها، نام‌ها و تصویرها ساختگی‌اند و هیچ‌کدام
-              بخشی از محتوای واقعی سایت نیستند.
-            </p>
-            <a href="#top">بازگشت به بالای صفحه</a>
-          </div>
-        </section>
-      </article>
+      <!-- ================= About ================= -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__inner">
+          <h2 id="about-title">درباره‌ی نشریه</h2>
+          <p>
+            نشریه‌ی فناوری نو به همت انجمن علمی دانشکده‌ی مهندسی کامپیوتر منتشر می‌شود؛ فضایی برای انتشار
+            یادداشت‌ها، پژوهش‌های دانشجویی و گفت‌وگوهایی که فناوری را از زاویه‌ی انسانی می‌نگرند.
+          </p>
+          <p>
+            این شماره یک نمونه‌ی آزمایشی برای بررسی قالب است؛ متن‌ها، نام‌ها و تصویرها ساختگی‌اند و بخشی از محتوای
+            واقعی سایت نیستند.
+          </p>
+        </div>
+      </section>
     </main>
 
     <footer class="colophon">
       <div class="colophon__inner">
-        <span>نشریه‌ی نمونه · شماره‌ی ۰۱ · پاییز ۱۴۰۵</span>
+        <span>نشریه‌ی فناوری نو · شماره ۱۸ · آذر ۱۴۰۵</span>
         <span>قالب آزمایشی · بدون وابستگی به منابع بیرونی</span>
       </div>
     </footer>
+
+    <script>
+      document.querySelectorAll("[data-print]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          window.print();
+        });
+      });
+    </script>
   </body>
 </html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" role="img">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="750" fill="#efe8fb" />
+  <ellipse cx="520" cy="380" rx="400" ry="300" fill="#e2d7f7" opacity="0.85" />
+
+  <g stroke="#b8a5e8" stroke-width="2" fill="none">
+    <path d="M300 250 L520 380 M520 380 L720 230 M520 380 L700 540 M520 380 L330 540" />
+    <path d="M300 250 L330 540 M720 230 L700 540 M300 250 L520 130 M520 130 L720 230" />
+    <path d="M330 540 L520 640 M700 540 L520 640" />
+  </g>
+
+  <g fill="#8f74cf">
+    <circle cx="300" cy="250" r="22" />
+    <circle cx="720" cy="230" r="18" />
+    <circle cx="700" cy="540" r="24" />
+    <circle cx="330" cy="540" r="16" />
+    <circle cx="520" cy="130" r="14" />
+    <circle cx="520" cy="640" r="12" />
+  </g>
+
+  <circle cx="520" cy="380" r="58" fill="none" stroke="#6f56b8" stroke-width="2" opacity="0.4" />
+  <circle cx="520" cy="380" r="36" fill="#6f56b8" />
+  <circle cx="520" cy="380" r="12" fill="#f3eefb" />
+
+  <g fill="#6f56b8" opacity="0.5">
+    <circle cx="420" cy="170" r="6" />
+    <circle cx="640" cy="620" r="6" />
+    <circle cx="250" cy="420" r="5" />
+    <circle cx="780" cy="380" r="5" />
+  </g>
+
+  <rect width="1000" height="750" filter="url(#grain)" opacity="0.08" style="mix-blend-mode: overlay" />
+</svg>
